@@ -1,6 +1,6 @@
 {
     "start": "Xush kelibsiz! Botdan foydalanishni boshlash uchun buyruqlardan birini tanlang.",
-    "help": "Buyruqlar:\n/start - Botni boshlash\n/help - Yordam\n/new - Yangi taqdimot yaratish",
+    "help": "Buyruqlar:\n/start - Botni boshlash\n/help - Yordam\n/send_text - Administratorga xabar yuborish",
     "new_presentation_topic": "Iltimos, taqdimot mavzusini kiriting:",
     "new_presentation_description": "Yaxshi! Endi taqdimotning qisqacha tavsifini kiriting:",
     "new_presentation_slide_count": "Rahmat! Nihoyat, taqdimotda nechta slayd bo'lishi kerakligini kiriting:",

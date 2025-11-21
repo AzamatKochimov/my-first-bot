@@ -1,6 +1,6 @@
 import json
 import os
-from aiogram.fsm.context import FSMContext
+from aiogram.dispatcher import FSMContext
 
 DEFAULT_LANGUAGE = "uz"
 

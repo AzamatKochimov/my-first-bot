@@ -1,7 +1,7 @@
 import asyncio
 import logging
 
-from aiogram import Bot, Dispatcher
+from aiogram import Bot, Dispatcher, types
 
 from config import Config, load_config
 from src.handlers import echo
@@ -26,12 +26,12 @@ async def main():
     load_translations()
 
     bot: Bot = Bot(token=config.tg_bot.token, parse_mode="HTML")
-    dp: Dispatcher = Dispatcher()
+    dp: Dispatcher = Dispatcher(bot)
 
-    dp.include_router(echo.router)
+    echo.register_handlers(dp)
 
-    await bot.delete_webhook(drop_pending_updates=True)
-    await dp.start_polling(bot)
+    await dp.skip_updates()
+    await dp.start_polling()
 
 
 if __name__ == "__main__":
